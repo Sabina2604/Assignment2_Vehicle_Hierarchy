@@ -7,9 +7,9 @@ public class Main {
         Driver driver1 = new Driver("Amir", "A12345");
         Driver driver2 = new Driver("Ali", "B67890");
 
-        //car1.setDriver(driver1);
-        //motorcycle1.setDriver(driver1);
-        //truck1.setDriver(driver2);
+        car1.setDriver(driver1);
+        motorcycle1.setDriver(driver1);
+        truck1.setDriver(driver2);
 
         Vehicle[] vehicles = {car1, motorcycle1 , truck1};
 
