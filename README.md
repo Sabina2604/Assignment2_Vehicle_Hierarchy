@@ -123,21 +123,21 @@ java Main
 
 The program displays information about three vehicles and their drivers.
 
-![First Run](docs/screenshots/firstRun.png)
+![First Run](docs/Screenshots/firstRun.png)
 
 ### Null Handling Test
 
 I tested the program without assigning a driver to all vehicle.
 The program displayed "No driver assigned." and continued working.
 
-![Null Test](docs/screenshots/null-test.png)
+![Null Test](docs/Screenshots/null-test.png)
 
 ### ElectricCar Test
 
 I added ElectricCar to the vehicle array to demonstrate
 multi-level inheritance and method overriding.
 
-![Electric Car](docs/screenshots/electric_car.png)
+![Electric Car](docs/Screenshots/electric_car.png)
 
 ## 7. Reflection
 
